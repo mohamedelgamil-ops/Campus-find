@@ -1,0 +1,50 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f4f6f9; color: #222; }
+
+.navbar {
+  display: flex; justify-content: space-between; align-items: center;
+  background: #1f3a5f; color: #fff; padding: 14px 24px; flex-wrap: wrap;
+}
+.navbar nav a { color: #fff; text-decoration: none; margin-left: 16px; }
+.navbar nav a:hover { text-decoration: underline; }
+
+.hero { text-align: center; padding: 60px 20px; }
+.hero p { margin: 12px 0 24px; }
+
+.btn {
+  display: inline-block; background: #e07a1f; color: #fff;
+  padding: 10px 22px; border-radius: 6px; text-decoration: none;
+}
+.form-box {
+  max-width: 400px; margin: 40px auto; background: #fff;
+  padding: 24px; border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+.form-box h2 { margin-bottom: 16px; }
+.form-box label { display: block; margin-top: 12px; font-weight: bold; }
+.form-box input {
+  width: 100%; padding: 8px; margin-top: 4px;
+  border: 1px solid #ccc; border-radius: 4px;
+}
+.form-box input.invalid { border-color: #c0392b; }
+.form-box .btn { margin-top: 18px; border: none; cursor: pointer; }
+.error { color: #c0392b; display: block; min-height: 16px; }
+.form-box select, .form-box textarea {
+  width: 100%; padding: 8px; margin-top: 4px;
+  border: 1px solid #ccc; border-radius: 4px; font-family: inherit;
+}
+.form-box select.invalid, .form-box textarea.invalid { border-color: #c0392b; }
+.admin-box { max-width: 900px; margin: 40px auto; padding: 0 16px; }
+.admin-box h2 { margin-bottom: 16px; }
+.table-wrap { overflow-x: auto; background: #fff; border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #eee; }
+th { background: #1f3a5f; color: #fff; }
+.status-pending { color: #e07a1f; font-weight: bold; }
+.status-approved { color: #27ae60; font-weight: bold; }
+.status-rejected { color: #c0392b; font-weight: bold; }
+.btn-sm { border: none; padding: 6px 12px; border-radius: 4px;
+  color: #fff; cursor: pointer; margin-right: 4px; }
+.btn-approve { background: #27ae60; }
+.btn-reject { background: #c0392b; }

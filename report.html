@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Item - CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">CampusFind</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="form-box">
+    <h2>Report an Item</h2>
+    <form id="reportForm" novalidate>
+      <label for="title">Item Title</label>
+      <input type="text" id="title" name="title">
+      <small class="error" id="titleError"></small>
+
+      <label for="type">Type</label>
+      <select id="type" name="type">
+        <option value="">-- Select --</option>
+        <option value="lost">Lost</option>
+        <option value="found">Found</option>
+      </select>
+      <small class="error" id="typeError"></small>
+
+      <label for="category">Category</label>
+      <select id="category" name="category">
+        <option value="">-- Select --</option>
+        <option value="1">Wallet</option>
+        <option value="2">Phone</option>
+        <option value="3">Books</option>
+        <option value="4">Keys</option>
+        <option value="5">Other</option>
+      </select>
+      <small class="error" id="categoryError"></small>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location">
+      <small class="error" id="locationError"></small>
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" rows="4"></textarea>
+      <small class="error" id="descriptionError"></small>
+
+      <button type="submit" class="btn">Submit Report</button>
+    </form>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
